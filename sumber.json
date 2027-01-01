@@ -1,0 +1,117 @@
+{
+  "volume": 5,
+  "date": "2027-01-01",
+  "info": {
+    "id": "Seleksi, perhitungan dan adaptasi lima bahasa. Sumber setiap artikel tercantum dalam bagian metode. Format paket berupa JSON berisi data zlib dalam Base64.",
+    "en": "Selection, calculations and adaptation in five languages. Each article cites its sources in the methods section. The packages are JSON containing Base64-encoded zlib data.",
+    "ms": "Pemilihan, pengiraan dan penyesuaian lima bahasa. Setiap rencana menyatakan sumber dalam bahagian kaedah. Pakej JSON mengandungi data zlib dalam Base64.",
+    "fr": "Sélection, calculs et adaptation en cinq langues. Chaque article cite ses sources dans la partie méthode. Les fichiers JSON contiennent des données zlib encodées en Base64.",
+    "es": "Selección, cálculos y adaptación en cinco idiomas. Las fuentes se citan en el apartado de método. Los paquetes JSON contienen datos zlib codificados en Base64."
+  },
+  "records": [
+    {
+      "id": [
+        100009,
+        100009
+      ],
+      "article": "w-kilat-guntur-100009",
+      "sources": [
+        [
+          "Severe Weather 101: Lightning FAQ",
+          "https://www.nssl.noaa.gov/education/svrwx101/lightning/faq/"
+        ],
+        [
+          "Understanding Lightning: Thunder",
+          "https://www.weather.gov/safety/lightning-science-thunder"
+        ],
+        [
+          "Lightning Tips",
+          "https://www.weather.gov/safety/lightning-tips"
+        ],
+        [
+          "Understanding Lightning Science",
+          "https://www.weather.gov/safety/lightning-science-overview"
+        ],
+        [
+          "17.2 Speed of Sound - University Physics Volume 1 | OpenStax",
+          "https://openstax.org/books/university-physics-volume-1/pages/17-2-speed-of-sound"
+        ],
+        [
+          "Physics Tutorial - Sound Waves - Properties of Sound - The Speed of Sound",
+          "https://www.physicsclassroom.com/tutorial/sound-waves/properties-of-sound/speed-of-sound"
+        ]
+      ]
+    },
+    {
+      "id": [
+        100010,
+        100010
+      ],
+      "article": "w-tarian-lebah-100010",
+      "sources": [
+        [
+          "Karl von Frisch - Nobel Lecture",
+          "https://www.nobelprize.org/uploads/2018/06/frisch-lecture.pdf"
+        ],
+        [
+          "Waggle Dance Distances as Integrative Indicators of Seasonal Foraging Challenges | PLOS One",
+          "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0093495"
+        ],
+        [
+          "Decoding waggle dances to determine where honey bees forage : The Sussex Plan : The Laboratory of Apiculture and Social Insects : University of Sussex",
+          "https://www.sussex.ac.uk/lasi/sussexplan/dances"
+        ]
+      ]
+    },
+    {
+      "id": [
+        100011,
+        100011
+      ],
+      "article": "w-bawang-air-mata-100011",
+      "sources": [
+        [
+          "An onion enzyme that makes the eyes water | Nature",
+          "https://www.nature.com/articles/419685a"
+        ],
+        [
+          "Why Do Onions Make You Cry? | Britannica",
+          "https://www.britannica.com/story/why-do-onions-make-you-cry"
+        ],
+        [
+          "How Tears Work | National Eye Institute",
+          "https://www.nei.nih.gov/eye-health-information/healthy-vision/how-eyes-work/how-tears-work"
+        ]
+      ]
+    },
+    {
+      "id": [
+        100012,
+        100012
+      ],
+      "article": "w-sendok-air-100012",
+      "sources": [
+        [
+          "2.3 Images Formed by Refraction - University Physics Volume 3 | OpenStax",
+          "https://openstax.org/books/university-physics-volume-3/pages/2-3-images-formed-by-refraction"
+        ],
+        [
+          "1.3 Refraction - University Physics Volume 3 | OpenStax",
+          "https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction"
+        ],
+        [
+          "Physics Tutorial - Refraction and Lenses - Refraction - Refraction and Sight",
+          "https://www.physicsclassroom.com/tutorial/refraction-and-lenses/refraction/refraction-and-sight"
+        ],
+        [
+          "Physics Tutorial - Refraction and Lenses - Snell's Law - Snell's Law",
+          "https://www.physicsclassroom.com/tutorial/refraction-and-lenses/snells-law/snells-law"
+        ],
+        [
+          "1.4 Total Internal Reflection - University Physics Volume 3 | OpenStax",
+          "https://openstax.org/books/university-physics-volume-3/pages/1-4-total-internal-reflection"
+        ]
+      ]
+    }
+  ]
+}
